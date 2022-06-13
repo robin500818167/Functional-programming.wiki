@@ -1,0 +1,1 @@
+Met functional programming leer je een programma te schrijven die een dataset ontleedt met behulp van de principes van Functional programming. Mijn feature 
